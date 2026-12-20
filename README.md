@@ -51,6 +51,7 @@
 - [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) - Comprehensive skill library including autoresearch orchestration with two-loop architecture (inner optimization + outer synthesis). ![GitHub stars](https://img.shields.io/github/stars/Orchestra-Research/AI-Research-SKILLs?style=social)
 - [WecoAI/aideml](https://github.com/WecoAI/aideml) - **AIDE**: Tree-search ML engineering agent that autonomously improves model performance via iterative code generation and evaluation. ![GitHub stars](https://img.shields.io/github/stars/WecoAI/aideml?style=social)
 - [weco.ai](https://weco.ai) - **Weco**: Cloud platform for AIDE with observability, experiment tracking, and managed runs — brings the autoresearch loop into production.
+- [nazeeh111/AutoResearch-X](https://github.com/nazeeh111/AutoResearch-X) - Runs budgeted experiments on Git projects and releases a patch only after it beats the baseline on fresh seeds and changed conditions. ![GitHub stars](https://img.shields.io/github/stars/nazeeh111/AutoResearch-X?style=social)
 
 ## 🔬 Research-agent systems
 
